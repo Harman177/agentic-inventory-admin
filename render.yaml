@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: inventory-admin
+    runtime: python
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: python backend/seed.py && uvicorn main:app --app-dir backend --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: JWT_SECRET
+        generateValue: true
+      - key: DATABASE_URL        # use a Neon/Supabase Postgres URL; SQLite resets on free-tier restarts
+        sync: false
+      - key: DEMO_READONLY_AGENT_KEY
+        sync: false
+      - key: DEMO_INVENTORY_AGENT_KEY
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false
+  - type: web
+    name: inventory-mcp
+    runtime: python
+    buildCommand: pip install -r mcp-server/requirements.txt
+    startCommand: python mcp-server/server.py --http
+    envVars:
+      - key: BACKEND_URL         # e.g. https://inventory-admin.onrender.com
+        sync: false

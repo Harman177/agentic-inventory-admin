@@ -1,0 +1,7 @@
+.env
+*.db
+agent_keys.local.txt
+__pycache__/
+.venv/
+.pytest_cache/
+node_modules/
