@@ -1,0 +1,512 @@
+[
+  {
+    "sku": "SHT-001",
+    "name": "Slim Fit Oxford Shirt",
+    "category": "Shirts",
+    "description": "Slim Fit Oxford Shirt - demo catalog item",
+    "image_url": "",
+    "price": 2809.0,
+    "stock": 6,
+    "reorder_level": 15
+  },
+  {
+    "sku": "SHT-002",
+    "name": "Linen Casual Shirt",
+    "category": "Shirts",
+    "description": "Linen Casual Shirt - demo catalog item",
+    "image_url": "",
+    "price": 2059.0,
+    "stock": 14,
+    "reorder_level": 8
+  },
+  {
+    "sku": "SHT-003",
+    "name": "Formal Poplin Shirt",
+    "category": "Shirts",
+    "description": "Formal Poplin Shirt - demo catalog item",
+    "image_url": "",
+    "price": 1709.0,
+    "stock": 60,
+    "reorder_level": 15
+  },
+  {
+    "sku": "SHT-004",
+    "name": "Checked Flannel Shirt",
+    "category": "Shirts",
+    "description": "Checked Flannel Shirt - demo catalog item",
+    "image_url": "",
+    "price": 1679.0,
+    "stock": 40,
+    "reorder_level": 8
+  },
+  {
+    "sku": "SHT-005",
+    "name": "Mandarin Collar Shirt",
+    "category": "Shirts",
+    "description": "Mandarin Collar Shirt - demo catalog item",
+    "image_url": "",
+    "price": 1559.0,
+    "stock": 6,
+    "reorder_level": 8
+  },
+  {
+    "sku": "SHT-006",
+    "name": "Striped Business Shirt",
+    "category": "Shirts",
+    "description": "Striped Business Shirt - demo catalog item",
+    "image_url": "",
+    "price": 2529.0,
+    "stock": 40,
+    "reorder_level": 15
+  },
+  {
+    "sku": "SHT-007",
+    "name": "Denim Overshirt",
+    "category": "Shirts",
+    "description": "Denim Overshirt - demo catalog item",
+    "image_url": "",
+    "price": 1909.0,
+    "stock": 60,
+    "reorder_level": 15
+  },
+  {
+    "sku": "SHT-008",
+    "name": "Printed Resort Shirt",
+    "category": "Shirts",
+    "description": "Printed Resort Shirt - demo catalog item",
+    "image_url": "",
+    "price": 2619.0,
+    "stock": 25,
+    "reorder_level": 10
+  },
+  {
+    "sku": "TRS-001",
+    "name": "Tapered Chinos",
+    "category": "Trousers",
+    "description": "Tapered Chinos - demo catalog item",
+    "image_url": "",
+    "price": 3199.0,
+    "stock": 25,
+    "reorder_level": 8
+  },
+  {
+    "sku": "TRS-002",
+    "name": "Pleated Formal Trousers",
+    "category": "Trousers",
+    "description": "Pleated Formal Trousers - demo catalog item",
+    "image_url": "",
+    "price": 2319.0,
+    "stock": 60,
+    "reorder_level": 10
+  },
+  {
+    "sku": "TRS-003",
+    "name": "Stretch Slim Trousers",
+    "category": "Trousers",
+    "description": "Stretch Slim Trousers - demo catalog item",
+    "image_url": "",
+    "price": 2569.0,
+    "stock": 14,
+    "reorder_level": 10
+  },
+  {
+    "sku": "TRS-004",
+    "name": "Cargo Trousers",
+    "category": "Trousers",
+    "description": "Cargo Trousers - demo catalog item",
+    "image_url": "",
+    "price": 2209.0,
+    "stock": 6,
+    "reorder_level": 8
+  },
+  {
+    "sku": "TRS-005",
+    "name": "Linen Drawstring Trousers",
+    "category": "Trousers",
+    "description": "Linen Drawstring Trousers - demo catalog item",
+    "image_url": "",
+    "price": 2729.0,
+    "stock": 90,
+    "reorder_level": 15
+  },
+  {
+    "sku": "TRS-006",
+    "name": "Herringbone Trousers",
+    "category": "Trousers",
+    "description": "Herringbone Trousers - demo catalog item",
+    "image_url": "",
+    "price": 2539.0,
+    "stock": 60,
+    "reorder_level": 15
+  },
+  {
+    "sku": "TRS-007",
+    "name": "Corduroy Trousers",
+    "category": "Trousers",
+    "description": "Corduroy Trousers - demo catalog item",
+    "image_url": "",
+    "price": 2939.0,
+    "stock": 40,
+    "reorder_level": 10
+  },
+  {
+    "sku": "BLZ-001",
+    "name": "Textured Notch Blazer",
+    "category": "Blazers",
+    "description": "Textured Notch Blazer - demo catalog item",
+    "image_url": "",
+    "price": 5319.0,
+    "stock": 40,
+    "reorder_level": 15
+  },
+  {
+    "sku": "BLZ-002",
+    "name": "Unstructured Linen Blazer",
+    "category": "Blazers",
+    "description": "Unstructured Linen Blazer - demo catalog item",
+    "image_url": "",
+    "price": 7529.0,
+    "stock": 90,
+    "reorder_level": 10
+  },
+  {
+    "sku": "BLZ-003",
+    "name": "Velvet Evening Blazer",
+    "category": "Blazers",
+    "description": "Velvet Evening Blazer - demo catalog item",
+    "image_url": "",
+    "price": 7359.0,
+    "stock": 14,
+    "reorder_level": 8
+  },
+  {
+    "sku": "BLZ-004",
+    "name": "Checked Wool Blazer",
+    "category": "Blazers",
+    "description": "Checked Wool Blazer - demo catalog item",
+    "image_url": "",
+    "price": 5189.0,
+    "stock": 60,
+    "reorder_level": 10
+  },
+  {
+    "sku": "BLZ-005",
+    "name": "Travel Blazer",
+    "category": "Blazers",
+    "description": "Travel Blazer - demo catalog item",
+    "image_url": "",
+    "price": 5319.0,
+    "stock": 90,
+    "reorder_level": 8
+  },
+  {
+    "sku": "BLZ-006",
+    "name": "Double Breasted Blazer",
+    "category": "Blazers",
+    "description": "Double Breasted Blazer - demo catalog item",
+    "image_url": "",
+    "price": 6559.0,
+    "stock": 25,
+    "reorder_level": 15
+  },
+  {
+    "sku": "SUT-001",
+    "name": "Classic Two-Piece Suit",
+    "category": "Suits",
+    "description": "Classic Two-Piece Suit - demo catalog item",
+    "image_url": "",
+    "price": 15979.0,
+    "stock": 14,
+    "reorder_level": 10
+  },
+  {
+    "sku": "SUT-002",
+    "name": "Slim Fit Charcoal Suit",
+    "category": "Suits",
+    "description": "Slim Fit Charcoal Suit - demo catalog item",
+    "image_url": "",
+    "price": 13429.0,
+    "stock": 60,
+    "reorder_level": 15
+  },
+  {
+    "sku": "SUT-003",
+    "name": "Navy Pinstripe Suit",
+    "category": "Suits",
+    "description": "Navy Pinstripe Suit - demo catalog item",
+    "image_url": "",
+    "price": 11169.0,
+    "stock": 40,
+    "reorder_level": 8
+  },
+  {
+    "sku": "SUT-004",
+    "name": "Wedding Tuxedo Set",
+    "category": "Suits",
+    "description": "Wedding Tuxedo Set - demo catalog item",
+    "image_url": "",
+    "price": 18749.0,
+    "stock": 60,
+    "reorder_level": 8
+  },
+  {
+    "sku": "SUT-005",
+    "name": "Three-Piece Formal Suit",
+    "category": "Suits",
+    "description": "Three-Piece Formal Suit - demo catalog item",
+    "image_url": "",
+    "price": 17569.0,
+    "stock": 25,
+    "reorder_level": 15
+  },
+  {
+    "sku": "TSH-001",
+    "name": "Pima Cotton Crew Tee",
+    "category": "T-Shirts",
+    "description": "Pima Cotton Crew Tee - demo catalog item",
+    "image_url": "",
+    "price": 1499.0,
+    "stock": 40,
+    "reorder_level": 15
+  },
+  {
+    "sku": "TSH-002",
+    "name": "Polo Pique Tee",
+    "category": "T-Shirts",
+    "description": "Polo Pique Tee - demo catalog item",
+    "image_url": "",
+    "price": 1129.0,
+    "stock": 90,
+    "reorder_level": 8
+  },
+  {
+    "sku": "TSH-003",
+    "name": "Henley Tee",
+    "category": "T-Shirts",
+    "description": "Henley Tee - demo catalog item",
+    "image_url": "",
+    "price": 1029.0,
+    "stock": 90,
+    "reorder_level": 10
+  },
+  {
+    "sku": "TSH-004",
+    "name": "Graphic Statement Tee",
+    "category": "T-Shirts",
+    "description": "Graphic Statement Tee - demo catalog item",
+    "image_url": "",
+    "price": 1209.0,
+    "stock": 25,
+    "reorder_level": 8
+  },
+  {
+    "sku": "TSH-005",
+    "name": "Performance Active Tee",
+    "category": "T-Shirts",
+    "description": "Performance Active Tee - demo catalog item",
+    "image_url": "",
+    "price": 1729.0,
+    "stock": 120,
+    "reorder_level": 15
+  },
+  {
+    "sku": "TSH-006",
+    "name": "Pocket Tee",
+    "category": "T-Shirts",
+    "description": "Pocket Tee - demo catalog item",
+    "image_url": "",
+    "price": 1119.0,
+    "stock": 14,
+    "reorder_level": 10
+  },
+  {
+    "sku": "TSH-007",
+    "name": "Ribbed Knit Tee",
+    "category": "T-Shirts",
+    "description": "Ribbed Knit Tee - demo catalog item",
+    "image_url": "",
+    "price": 1199.0,
+    "stock": 90,
+    "reorder_level": 15
+  },
+  {
+    "sku": "JNS-001",
+    "name": "Slim Indigo Jeans",
+    "category": "Jeans",
+    "description": "Slim Indigo Jeans - demo catalog item",
+    "image_url": "",
+    "price": 2939.0,
+    "stock": 14,
+    "reorder_level": 8
+  },
+  {
+    "sku": "JNS-002",
+    "name": "Relaxed Fit Jeans",
+    "category": "Jeans",
+    "description": "Relaxed Fit Jeans - demo catalog item",
+    "image_url": "",
+    "price": 2499.0,
+    "stock": 60,
+    "reorder_level": 15
+  },
+  {
+    "sku": "JNS-003",
+    "name": "Black Stretch Jeans",
+    "category": "Jeans",
+    "description": "Black Stretch Jeans - demo catalog item",
+    "image_url": "",
+    "price": 2539.0,
+    "stock": 60,
+    "reorder_level": 10
+  },
+  {
+    "sku": "JNS-004",
+    "name": "Washed Grey Jeans",
+    "category": "Jeans",
+    "description": "Washed Grey Jeans - demo catalog item",
+    "image_url": "",
+    "price": 3839.0,
+    "stock": 40,
+    "reorder_level": 10
+  },
+  {
+    "sku": "JNS-005",
+    "name": "Selvedge Straight Jeans",
+    "category": "Jeans",
+    "description": "Selvedge Straight Jeans - demo catalog item",
+    "image_url": "",
+    "price": 2449.0,
+    "stock": 120,
+    "reorder_level": 8
+  },
+  {
+    "sku": "FTW-001",
+    "name": "Leather Oxford Shoes",
+    "category": "Footwear",
+    "description": "Leather Oxford Shoes - demo catalog item",
+    "image_url": "",
+    "price": 7169.0,
+    "stock": 40,
+    "reorder_level": 8
+  },
+  {
+    "sku": "FTW-002",
+    "name": "Suede Chelsea Boots",
+    "category": "Footwear",
+    "description": "Suede Chelsea Boots - demo catalog item",
+    "image_url": "",
+    "price": 3899.0,
+    "stock": 14,
+    "reorder_level": 8
+  },
+  {
+    "sku": "FTW-003",
+    "name": "Minimal White Sneakers",
+    "category": "Footwear",
+    "description": "Minimal White Sneakers - demo catalog item",
+    "image_url": "",
+    "price": 6459.0,
+    "stock": 40,
+    "reorder_level": 10
+  },
+  {
+    "sku": "FTW-004",
+    "name": "Penny Loafers",
+    "category": "Footwear",
+    "description": "Penny Loafers - demo catalog item",
+    "image_url": "",
+    "price": 6119.0,
+    "stock": 40,
+    "reorder_level": 10
+  },
+  {
+    "sku": "FTW-005",
+    "name": "Derby Brogues",
+    "category": "Footwear",
+    "description": "Derby Brogues - demo catalog item",
+    "image_url": "",
+    "price": 7329.0,
+    "stock": 25,
+    "reorder_level": 15
+  },
+  {
+    "sku": "FTW-006",
+    "name": "Monk Strap Shoes",
+    "category": "Footwear",
+    "description": "Monk Strap Shoes - demo catalog item",
+    "image_url": "",
+    "price": 3089.0,
+    "stock": 60,
+    "reorder_level": 8
+  },
+  {
+    "sku": "ACC-001",
+    "name": "Leather Belt",
+    "category": "Accessories",
+    "description": "Leather Belt - demo catalog item",
+    "image_url": "",
+    "price": 1899.0,
+    "stock": 90,
+    "reorder_level": 10
+  },
+  {
+    "sku": "ACC-002",
+    "name": "Silk Tie",
+    "category": "Accessories",
+    "description": "Silk Tie - demo catalog item",
+    "image_url": "",
+    "price": 2069.0,
+    "stock": 60,
+    "reorder_level": 8
+  },
+  {
+    "sku": "ACC-003",
+    "name": "Pocket Square Set",
+    "category": "Accessories",
+    "description": "Pocket Square Set - demo catalog item",
+    "image_url": "",
+    "price": 1099.0,
+    "stock": 25,
+    "reorder_level": 10
+  },
+  {
+    "sku": "ACC-004",
+    "name": "Cufflink Set",
+    "category": "Accessories",
+    "description": "Cufflink Set - demo catalog item",
+    "image_url": "",
+    "price": 499.0,
+    "stock": 120,
+    "reorder_level": 15
+  },
+  {
+    "sku": "ACC-005",
+    "name": "Wool Scarf",
+    "category": "Accessories",
+    "description": "Wool Scarf - demo catalog item",
+    "image_url": "",
+    "price": 1039.0,
+    "stock": 120,
+    "reorder_level": 8
+  },
+  {
+    "sku": "ACC-006",
+    "name": "Leather Wallet",
+    "category": "Accessories",
+    "description": "Leather Wallet - demo catalog item",
+    "image_url": "",
+    "price": 1539.0,
+    "stock": 90,
+    "reorder_level": 15
+  },
+  {
+    "sku": "ACC-007",
+    "name": "Aviator Sunglasses",
+    "category": "Accessories",
+    "description": "Aviator Sunglasses - demo catalog item",
+    "image_url": "",
+    "price": 1109.0,
+    "stock": 90,
+    "reorder_level": 15
+  }
+]

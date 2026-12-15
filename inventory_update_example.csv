@@ -1,0 +1,6 @@
+sku,name,category,price,stock,reorder_level
+SHT-001,Slim Fit Oxford Shirt,Shirts,1799,150,10
+TSH-002,Polo Pique Tee,T-Shirts,999,5,12
+JNS-003,Black Stretch Jeans,Jeans,2499,70,10
+NEW-001,Merino Crew Sweater,Knitwear,3299,35,10
+NEW-002,Quilted Gilet,Outerwear,3999,22,8

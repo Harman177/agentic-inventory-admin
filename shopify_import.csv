@@ -1,0 +1,52 @@
+Handle,Title,Body (HTML),Vendor,Type,Published,Option1 Name,Option1 Value,Variant SKU,Variant Inventory Tracker,Variant Inventory Qty,Variant Inventory Policy,Variant Fulfillment Service,Variant Price,Image Src,Status
+slim-fit-oxford-shirt-sht-001,Slim Fit Oxford Shirt,<p>Slim Fit Oxford Shirt - demo catalog item</p>,Demo Menswear,Shirts,TRUE,Title,Default Title,SHT-001,shopify,25,deny,manual,2809.0,,active
+linen-casual-shirt-sht-002,Linen Casual Shirt,<p>Linen Casual Shirt - demo catalog item</p>,Demo Menswear,Shirts,TRUE,Title,Default Title,SHT-002,shopify,3,deny,manual,1959.0,,active
+formal-poplin-shirt-sht-003,Formal Poplin Shirt,<p>Formal Poplin Shirt - demo catalog item</p>,Demo Menswear,Shirts,TRUE,Title,Default Title,SHT-003,shopify,60,deny,manual,2619.0,,active
+checked-flannel-shirt-sht-004,Checked Flannel Shirt,<p>Checked Flannel Shirt - demo catalog item</p>,Demo Menswear,Shirts,TRUE,Title,Default Title,SHT-004,shopify,12,deny,manual,1559.0,,active
+mandarin-collar-shirt-sht-005,Mandarin Collar Shirt,<p>Mandarin Collar Shirt - demo catalog item</p>,Demo Menswear,Shirts,TRUE,Title,Default Title,SHT-005,shopify,12,deny,manual,2729.0,,active
+striped-business-shirt-sht-006,Striped Business Shirt,<p>Striped Business Shirt - demo catalog item</p>,Demo Menswear,Shirts,TRUE,Title,Default Title,SHT-006,shopify,60,deny,manual,2829.0,,active
+denim-overshirt-sht-007,Denim Overshirt,<p>Denim Overshirt - demo catalog item</p>,Demo Menswear,Shirts,TRUE,Title,Default Title,SHT-007,shopify,0,deny,manual,2419.0,,active
+printed-resort-shirt-sht-008,Printed Resort Shirt,<p>Printed Resort Shirt - demo catalog item</p>,Demo Menswear,Shirts,TRUE,Title,Default Title,SHT-008,shopify,25,deny,manual,2929.0,,active
+tapered-chinos-trs-001,Tapered Chinos,<p>Tapered Chinos - demo catalog item</p>,Demo Menswear,Trousers,TRUE,Title,Default Title,TRS-001,shopify,2,deny,manual,2439.0,,active
+pleated-formal-trousers-trs-002,Pleated Formal Trousers,<p>Pleated Formal Trousers - demo catalog item</p>,Demo Menswear,Trousers,TRUE,Title,Default Title,TRS-002,shopify,40,deny,manual,2189.0,,active
+stretch-slim-trousers-trs-003,Stretch Slim Trousers,<p>Stretch Slim Trousers - demo catalog item</p>,Demo Menswear,Trousers,TRUE,Title,Default Title,TRS-003,shopify,0,deny,manual,3239.0,,active
+cargo-trousers-trs-004,Cargo Trousers,<p>Cargo Trousers - demo catalog item</p>,Demo Menswear,Trousers,TRUE,Title,Default Title,TRS-004,shopify,60,deny,manual,2939.0,,active
+linen-drawstring-trousers-trs-005,Linen Drawstring Trousers,<p>Linen Drawstring Trousers - demo catalog item</p>,Demo Menswear,Trousers,TRUE,Title,Default Title,TRS-005,shopify,40,deny,manual,3129.0,,active
+herringbone-trousers-trs-006,Herringbone Trousers,<p>Herringbone Trousers - demo catalog item</p>,Demo Menswear,Trousers,TRUE,Title,Default Title,TRS-006,shopify,0,deny,manual,2389.0,,active
+corduroy-trousers-trs-007,Corduroy Trousers,<p>Corduroy Trousers - demo catalog item</p>,Demo Menswear,Trousers,TRUE,Title,Default Title,TRS-007,shopify,3,deny,manual,2459.0,,active
+textured-notch-blazer-blz-001,Textured Notch Blazer,<p>Textured Notch Blazer - demo catalog item</p>,Demo Menswear,Blazers,TRUE,Title,Default Title,BLZ-001,shopify,25,deny,manual,8549.0,,active
+unstructured-linen-blazer-blz-002,Unstructured Linen Blazer,<p>Unstructured Linen Blazer - demo catalog item</p>,Demo Menswear,Blazers,TRUE,Title,Default Title,BLZ-002,shopify,6,deny,manual,7599.0,,active
+velvet-evening-blazer-blz-003,Velvet Evening Blazer,<p>Velvet Evening Blazer - demo catalog item</p>,Demo Menswear,Blazers,TRUE,Title,Default Title,BLZ-003,shopify,25,deny,manual,6449.0,,active
+checked-wool-blazer-blz-004,Checked Wool Blazer,<p>Checked Wool Blazer - demo catalog item</p>,Demo Menswear,Blazers,TRUE,Title,Default Title,BLZ-004,shopify,3,deny,manual,8839.0,,active
+travel-blazer-blz-005,Travel Blazer,<p>Travel Blazer - demo catalog item</p>,Demo Menswear,Blazers,TRUE,Title,Default Title,BLZ-005,shopify,12,deny,manual,7599.0,,active
+double-breasted-blazer-blz-006,Double Breasted Blazer,<p>Double Breasted Blazer - demo catalog item</p>,Demo Menswear,Blazers,TRUE,Title,Default Title,BLZ-006,shopify,120,deny,manual,6889.0,,active
+classic-two-piece-suit-sut-001,Classic Two-Piece Suit,<p>Classic Two-Piece Suit - demo catalog item</p>,Demo Menswear,Suits,TRUE,Title,Default Title,SUT-001,shopify,0,deny,manual,15309.0,,active
+slim-fit-charcoal-suit-sut-002,Slim Fit Charcoal Suit,<p>Slim Fit Charcoal Suit - demo catalog item</p>,Demo Menswear,Suits,TRUE,Title,Default Title,SUT-002,shopify,60,deny,manual,10519.0,,active
+navy-pinstripe-suit-sut-003,Navy Pinstripe Suit,<p>Navy Pinstripe Suit - demo catalog item</p>,Demo Menswear,Suits,TRUE,Title,Default Title,SUT-003,shopify,40,deny,manual,11079.0,,active
+wedding-tuxedo-set-sut-004,Wedding Tuxedo Set,<p>Wedding Tuxedo Set - demo catalog item</p>,Demo Menswear,Suits,TRUE,Title,Default Title,SUT-004,shopify,90,deny,manual,18179.0,,active
+three-piece-formal-suit-sut-005,Three-Piece Formal Suit,<p>Three-Piece Formal Suit - demo catalog item</p>,Demo Menswear,Suits,TRUE,Title,Default Title,SUT-005,shopify,120,deny,manual,14339.0,,active
+pima-cotton-crew-tee-tsh-001,Pima Cotton Crew Tee,<p>Pima Cotton Crew Tee - demo catalog item</p>,Demo Menswear,T-Shirts,TRUE,Title,Default Title,TSH-001,shopify,60,deny,manual,1069.0,,active
+polo-pique-tee-tsh-002,Polo Pique Tee,<p>Polo Pique Tee - demo catalog item</p>,Demo Menswear,T-Shirts,TRUE,Title,Default Title,TSH-002,shopify,6,deny,manual,1209.0,,active
+henley-tee-tsh-003,Henley Tee,<p>Henley Tee - demo catalog item</p>,Demo Menswear,T-Shirts,TRUE,Title,Default Title,TSH-003,shopify,0,deny,manual,1299.0,,active
+graphic-statement-tee-tsh-004,Graphic Statement Tee,<p>Graphic Statement Tee - demo catalog item</p>,Demo Menswear,T-Shirts,TRUE,Title,Default Title,TSH-004,shopify,60,deny,manual,959.0,,active
+performance-active-tee-tsh-005,Performance Active Tee,<p>Performance Active Tee - demo catalog item</p>,Demo Menswear,T-Shirts,TRUE,Title,Default Title,TSH-005,shopify,90,deny,manual,859.0,,active
+pocket-tee-tsh-006,Pocket Tee,<p>Pocket Tee - demo catalog item</p>,Demo Menswear,T-Shirts,TRUE,Title,Default Title,TSH-006,shopify,0,deny,manual,1059.0,,active
+ribbed-knit-tee-tsh-007,Ribbed Knit Tee,<p>Ribbed Knit Tee - demo catalog item</p>,Demo Menswear,T-Shirts,TRUE,Title,Default Title,TSH-007,shopify,120,deny,manual,1539.0,,active
+slim-indigo-jeans-jns-001,Slim Indigo Jeans,<p>Slim Indigo Jeans - demo catalog item</p>,Demo Menswear,Jeans,TRUE,Title,Default Title,JNS-001,shopify,3,deny,manual,3569.0,,active
+relaxed-fit-jeans-jns-002,Relaxed Fit Jeans,<p>Relaxed Fit Jeans - demo catalog item</p>,Demo Menswear,Jeans,TRUE,Title,Default Title,JNS-002,shopify,0,deny,manual,2889.0,,active
+black-stretch-jeans-jns-003,Black Stretch Jeans,<p>Black Stretch Jeans - demo catalog item</p>,Demo Menswear,Jeans,TRUE,Title,Default Title,JNS-003,shopify,120,deny,manual,3789.0,,active
+washed-grey-jeans-jns-004,Washed Grey Jeans,<p>Washed Grey Jeans - demo catalog item</p>,Demo Menswear,Jeans,TRUE,Title,Default Title,JNS-004,shopify,5,deny,manual,3039.0,,active
+selvedge-straight-jeans-jns-005,Selvedge Straight Jeans,<p>Selvedge Straight Jeans - demo catalog item</p>,Demo Menswear,Jeans,TRUE,Title,Default Title,JNS-005,shopify,12,deny,manual,3719.0,,active
+leather-oxford-shoes-ftw-001,Leather Oxford Shoes,<p>Leather Oxford Shoes - demo catalog item</p>,Demo Menswear,Footwear,TRUE,Title,Default Title,FTW-001,shopify,120,deny,manual,6059.0,,active
+suede-chelsea-boots-ftw-002,Suede Chelsea Boots,<p>Suede Chelsea Boots - demo catalog item</p>,Demo Menswear,Footwear,TRUE,Title,Default Title,FTW-002,shopify,90,deny,manual,2999.0,,active
+minimal-white-sneakers-ftw-003,Minimal White Sneakers,<p>Minimal White Sneakers - demo catalog item</p>,Demo Menswear,Footwear,TRUE,Title,Default Title,FTW-003,shopify,2,deny,manual,3919.0,,active
+penny-loafers-ftw-004,Penny Loafers,<p>Penny Loafers - demo catalog item</p>,Demo Menswear,Footwear,TRUE,Title,Default Title,FTW-004,shopify,3,deny,manual,3469.0,,active
+derby-brogues-ftw-005,Derby Brogues,<p>Derby Brogues - demo catalog item</p>,Demo Menswear,Footwear,TRUE,Title,Default Title,FTW-005,shopify,120,deny,manual,6979.0,,active
+monk-strap-shoes-ftw-006,Monk Strap Shoes,<p>Monk Strap Shoes - demo catalog item</p>,Demo Menswear,Footwear,TRUE,Title,Default Title,FTW-006,shopify,120,deny,manual,4049.0,,active
+leather-belt-acc-001,Leather Belt,<p>Leather Belt - demo catalog item</p>,Demo Menswear,Accessories,TRUE,Title,Default Title,ACC-001,shopify,60,deny,manual,1039.0,,active
+silk-tie-acc-002,Silk Tie,<p>Silk Tie - demo catalog item</p>,Demo Menswear,Accessories,TRUE,Title,Default Title,ACC-002,shopify,12,deny,manual,2399.0,,active
+pocket-square-set-acc-003,Pocket Square Set,<p>Pocket Square Set - demo catalog item</p>,Demo Menswear,Accessories,TRUE,Title,Default Title,ACC-003,shopify,40,deny,manual,1139.0,,active
+cufflink-set-acc-004,Cufflink Set,<p>Cufflink Set - demo catalog item</p>,Demo Menswear,Accessories,TRUE,Title,Default Title,ACC-004,shopify,3,deny,manual,2339.0,,active
+wool-scarf-acc-005,Wool Scarf,<p>Wool Scarf - demo catalog item</p>,Demo Menswear,Accessories,TRUE,Title,Default Title,ACC-005,shopify,0,deny,manual,959.0,,active
+leather-wallet-acc-006,Leather Wallet,<p>Leather Wallet - demo catalog item</p>,Demo Menswear,Accessories,TRUE,Title,Default Title,ACC-006,shopify,12,deny,manual,1629.0,,active
+aviator-sunglasses-acc-007,Aviator Sunglasses,<p>Aviator Sunglasses - demo catalog item</p>,Demo Menswear,Accessories,TRUE,Title,Default Title,ACC-007,shopify,0,deny,manual,639.0,,active

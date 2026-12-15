@@ -1,0 +1,52 @@
+sku,name,category,price,stock,reorder_level
+SHT-001,Slim Fit Oxford Shirt,Shirts,2809.0,6,15
+SHT-002,Linen Casual Shirt,Shirts,2059.0,14,8
+SHT-003,Formal Poplin Shirt,Shirts,1709.0,60,15
+SHT-004,Checked Flannel Shirt,Shirts,1679.0,40,8
+SHT-005,Mandarin Collar Shirt,Shirts,1559.0,6,8
+SHT-006,Striped Business Shirt,Shirts,2529.0,40,15
+SHT-007,Denim Overshirt,Shirts,1909.0,60,15
+SHT-008,Printed Resort Shirt,Shirts,2619.0,25,10
+TRS-001,Tapered Chinos,Trousers,3199.0,25,8
+TRS-002,Pleated Formal Trousers,Trousers,2319.0,60,10
+TRS-003,Stretch Slim Trousers,Trousers,2569.0,14,10
+TRS-004,Cargo Trousers,Trousers,2209.0,6,8
+TRS-005,Linen Drawstring Trousers,Trousers,2729.0,90,15
+TRS-006,Herringbone Trousers,Trousers,2539.0,60,15
+TRS-007,Corduroy Trousers,Trousers,2939.0,40,10
+BLZ-001,Textured Notch Blazer,Blazers,5319.0,40,15
+BLZ-002,Unstructured Linen Blazer,Blazers,7529.0,90,10
+BLZ-003,Velvet Evening Blazer,Blazers,7359.0,14,8
+BLZ-004,Checked Wool Blazer,Blazers,5189.0,60,10
+BLZ-005,Travel Blazer,Blazers,5319.0,90,8
+BLZ-006,Double Breasted Blazer,Blazers,6559.0,25,15
+SUT-001,Classic Two-Piece Suit,Suits,15979.0,14,10
+SUT-002,Slim Fit Charcoal Suit,Suits,13429.0,60,15
+SUT-003,Navy Pinstripe Suit,Suits,11169.0,40,8
+SUT-004,Wedding Tuxedo Set,Suits,18749.0,60,8
+SUT-005,Three-Piece Formal Suit,Suits,17569.0,25,15
+TSH-001,Pima Cotton Crew Tee,T-Shirts,1499.0,40,15
+TSH-002,Polo Pique Tee,T-Shirts,1129.0,90,8
+TSH-003,Henley Tee,T-Shirts,1029.0,90,10
+TSH-004,Graphic Statement Tee,T-Shirts,1209.0,25,8
+TSH-005,Performance Active Tee,T-Shirts,1729.0,120,15
+TSH-006,Pocket Tee,T-Shirts,1119.0,14,10
+TSH-007,Ribbed Knit Tee,T-Shirts,1199.0,90,15
+JNS-001,Slim Indigo Jeans,Jeans,2939.0,14,8
+JNS-002,Relaxed Fit Jeans,Jeans,2499.0,60,15
+JNS-003,Black Stretch Jeans,Jeans,2539.0,60,10
+JNS-004,Washed Grey Jeans,Jeans,3839.0,40,10
+JNS-005,Selvedge Straight Jeans,Jeans,2449.0,120,8
+FTW-001,Leather Oxford Shoes,Footwear,7169.0,40,8
+FTW-002,Suede Chelsea Boots,Footwear,3899.0,14,8
+FTW-003,Minimal White Sneakers,Footwear,6459.0,40,10
+FTW-004,Penny Loafers,Footwear,6119.0,40,10
+FTW-005,Derby Brogues,Footwear,7329.0,25,15
+FTW-006,Monk Strap Shoes,Footwear,3089.0,60,8
+ACC-001,Leather Belt,Accessories,1899.0,90,10
+ACC-002,Silk Tie,Accessories,2069.0,60,8
+ACC-003,Pocket Square Set,Accessories,1099.0,25,10
+ACC-004,Cufflink Set,Accessories,499.0,120,15
+ACC-005,Wool Scarf,Accessories,1039.0,120,8
+ACC-006,Leather Wallet,Accessories,1539.0,90,15
+ACC-007,Aviator Sunglasses,Accessories,1109.0,90,15

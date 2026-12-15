@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "agentic-inventory-remote": {
+      "url": "https://<your-mcp>.onrender.com/mcp",
+      "headers": { "Authorization": "Bearer <AGENT_API_KEY>" }
+    },
+    "agentic-inventory-local-stdio": {
+      "command": "python",
+      "args": ["mcp-server/server.py"],
+      "env": { "BACKEND_URL": "http://127.0.0.1:8000", "AGENT_API_KEY": "<AGENT_API_KEY>" }
+    }
+  }
+}
